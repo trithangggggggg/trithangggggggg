@@ -98,17 +98,30 @@ I am **Nguyen Tri Thang (Tri Thang)**, an Information Technology student at **Po
 
 <div align="center">
 
-<!-- GitHub Stats & Top Languages (Light / Dark Mode Adaptive) -->
+<!-- Profile Summary Cards (Generated via GitHub Actions - Light / Dark Mode Adaptive) -->
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=trithangggggggg&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=e2e8f0" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=trithangggggggg&show_icons=true&hide_border=true&bg_color=ffffff&title_color=2563eb&icon_color=2563eb&text_color=1e293b" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=trithangggggggg&show_icons=true&hide_border=true&bg_color=0d1117&title_color=3b82f6&icon_color=3b82f6&text_color=e2e8f0" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/github_dark/0-profile-details.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/default/0-profile-details.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/github_dark/0-profile-details.svg" alt="Profile Details & Activity" />
+  </picture>
+</p>
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/github_dark/3-stats.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/default/3-stats.svg" />
+    <img height="175" src="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/github_dark/3-stats.svg" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=trithangggggggg&layout=compact&hide_border=true&bg_color=0d1117&title_color=3b82f6&text_color=e2e8f0" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=trithangggggggg&layout=compact&hide_border=true&bg_color=ffffff&title_color=2563eb&text_color=1e293b" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=trithangggggggg&layout=compact&hide_border=true&bg_color=0d1117&title_color=3b82f6&text_color=e2e8f0" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/default/1-repos-per-language.svg" />
+    <img height="175" src="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/github_dark/1-repos-per-language.svg" alt="Top Languages by Repo" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/default/2-most-commit-language.svg" />
+    <img height="175" src="https://raw.githubusercontent.com/trithangggggggg/trithangggggggg/main/profile-summary-card-output/github_dark/2-most-commit-language.svg" alt="Most Commit Language" />
   </picture>
 </p>
 
@@ -118,15 +131,6 @@ I am **Nguyen Tri Thang (Tri Thang)**, an Information Technology student at **Po
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=trithangggggggg&hide_border=true&background=0d1117&ring=3b82f6&fire=3b82f6&currStreakLabel=3b82f6&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" />
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=trithangggggggg&hide_border=true&background=ffffff&ring=2563eb&fire=2563eb&currStreakLabel=2563eb&sideLabels=334155&currStreakNum=0f172a&sideNums=0f172a&dates=64748b" />
     <img src="https://streak-stats.demolab.com?user=trithangggggggg&hide_border=true&background=0d1117&ring=3b82f6&fire=3b82f6&currStreakLabel=3b82f6&sideLabels=e2e8f0&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8" alt="GitHub Streak" />
-  </picture>
-</p>
-
-<!-- Activity Graph (Light / Dark Mode Adaptive) -->
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=trithangggggggg&bg_color=0d1117&color=94a3b8&line=3b82f6&point=f8fafc&area=true&area_color=1e3a8a&hide_border=true" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=trithangggggggg&bg_color=ffffff&color=334155&line=2563eb&point=0f172a&area=true&area_color=dbeafe&hide_border=true" />
-    <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=trithangggggggg&bg_color=0d1117&color=94a3b8&line=3b82f6&point=f8fafc&area=true&area_color=1e3a8a&hide_border=true" alt="Activity Graph" />
   </picture>
 </p>
 
